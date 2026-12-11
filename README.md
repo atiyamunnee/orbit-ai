@@ -1,5 +1,5 @@
 
-# 🪐 Orbit AI
+# Orbit AI
 
 An AI-powered educational assistant that uses Retrieval-Augmented
 Generation (RAG) to answer questions about the solar system using
